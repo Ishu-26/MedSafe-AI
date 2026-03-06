@@ -1,0 +1,290 @@
+2026-02-27 22:02:00.216648 : OCR completed
+2026-02-27 22:02:09.219972 : LLM parsing completed
+2026-02-27 22:02:09.230029 : Medicine validation completed
+2026-02-27 22:02:09.279253 : Interaction checking completed
+2026-02-27 22:02:14.639467 : AI summary generated
+2026-02-27 22:02:14.639971 : Symptom analysis completed
+2026-02-27 22:02:14.640382 : Side effect analysis completed
+2026-02-27 22:02:14.640795 : Risk prediction completed
+2026-02-27 22:02:26.899001 : Symptom AI explanation generated
+2026-03-01 11:57:56.461003 : OCR completed
+2026-03-01 11:58:07.825453 : LLM parsing completed
+2026-03-01 11:58:07.856455 : Medicine validation completed
+2026-03-01 11:58:07.866041 : Prescription saved to database
+2026-03-01 11:58:07.917355 : Interaction checking completed
+2026-03-01 11:58:07.921771 : Interactions saved to database
+2026-03-01 11:58:13.869611 : AI summary generated
+2026-03-01 11:58:13.870457 : Symptom analysis completed
+2026-03-01 11:58:13.871160 : Side effect analysis completed
+2026-03-01 11:58:13.872268 : Risk prediction completed
+2026-03-01 11:58:13.881771 : Side effects saved to database
+2026-03-01 11:58:27.740615 : Symptom AI explanation generated
+2026-03-03 11:54:18.915930 : OCR completed
+2026-03-03 11:54:28.732131 : LLM parsing completed
+2026-03-03 11:54:28.744503 : Medicine validation completed
+2026-03-03 11:54:28.882414 : Prescription saved
+2026-03-03 11:54:28.920193 : Interaction checking completed
+2026-03-03 11:54:29.073508 : Interactions saved
+2026-03-03 11:54:33.433394 : AI summary generated
+2026-03-03 11:55:01.435362 : Symptom analysis completed
+2026-03-03 11:55:01.435942 : Side effect analysis completed
+2026-03-03 11:55:01.436335 : Risk prediction completed
+2026-03-03 11:55:01.480327 : Side effects saved
+2026-03-03 11:55:10.720186 : Symptom AI explanation generated
+2026-03-03 11:59:57.251600 : OCR completed
+2026-03-03 11:59:59.258022 : LLM parsing completed
+2026-03-03 11:59:59.267585 : Medicine validation completed
+2026-03-03 11:59:59.415660 : Prescription saved
+2026-03-03 11:59:59.444444 : Interaction checking completed
+2026-03-03 11:59:59.475494 : Interactions saved
+2026-03-03 12:00:04.238204 : AI summary generated
+2026-03-03 12:00:30.935747 : Symptom analysis completed
+2026-03-03 12:00:30.936208 : Side effect analysis completed
+2026-03-03 12:00:30.936892 : Risk prediction completed
+2026-03-03 12:00:30.984676 : Side effects saved
+2026-03-03 12:00:43.607504 : Symptom AI explanation generated
+2026-03-05 11:06:08.677811 : OCR completed
+2026-03-05 11:06:24.993750 : LLM parsing completed
+2026-03-05 11:06:25.155665 : Medicine validation completed
+2026-03-05 11:06:25.470065 : Prescription saved
+2026-03-05 11:06:25.759578 : Interaction checking completed
+2026-03-05 11:06:25.848514 : Interactions saved
+2026-03-05 11:06:29.454123 : AI summary generated
+2026-03-05 11:06:36.255274 : OCR completed
+2026-03-05 11:06:38.384016 : LLM parsing completed
+2026-03-05 11:06:38.385398 : Medicine validation completed
+2026-03-05 11:06:38.441266 : Prescription saved
+2026-03-05 11:06:38.442171 : Interaction checking completed
+2026-03-05 11:06:38.479169 : Interactions saved
+2026-03-05 11:06:38.479975 : AI summary generated
+2026-03-05 11:07:37.600746 : Symptom analysis completed
+2026-03-05 11:07:37.603661 : Side effect analysis completed
+2026-03-05 11:07:37.605639 : Risk prediction completed
+2026-03-05 11:07:37.664992 : Side effects saved
+2026-03-05 11:07:50.622319 : Symptom AI explanation generated
+2026-03-05 11:10:24.648554 : OCR completed
+2026-03-05 11:10:26.719989 : LLM parsing completed
+2026-03-05 11:10:26.740479 : Medicine validation completed
+2026-03-05 11:10:26.775696 : Prescription saved
+2026-03-05 11:10:26.886101 : Interaction checking completed
+2026-03-05 11:10:27.063000 : Interactions saved
+2026-03-05 11:10:28.765422 : AI summary generated
+2026-03-05 11:18:38.854624 : Symptom analysis completed
+2026-03-05 11:18:38.857558 : Side effect analysis completed
+2026-03-05 11:18:38.859483 : Risk prediction completed
+2026-03-05 11:18:38.991458 : Side effects saved
+2026-03-05 11:19:02.225332 : Symptom AI explanation generated
+2026-03-05 11:32:19.384881 : OCR completed
+2026-03-05 11:32:19.393633 : OCR completed
+2026-03-05 11:32:19.754438 : OCR completed
+2026-03-05 11:32:19.761583 : OCR completed
+2026-03-05 11:32:29.812111 : LLM parsing completed
+2026-03-05 11:32:29.897843 : Medicine validation completed
+2026-03-05 11:32:30.081658 : Prescription saved
+2026-03-05 11:32:30.325344 : Interaction checking completed
+2026-03-05 11:32:30.360237 : Interactions saved
+2026-03-05 11:32:31.207974 : LLM parsing completed
+2026-03-05 11:32:31.257906 : Medicine validation completed
+2026-03-05 11:32:31.331993 : Prescription saved
+2026-03-05 11:32:31.455125 : Interaction checking completed
+2026-03-05 11:32:31.598621 : Interactions saved
+2026-03-05 11:32:32.618125 : LLM parsing completed
+2026-03-05 11:32:32.661598 : Medicine validation completed
+2026-03-05 11:32:32.750167 : Prescription saved
+2026-03-05 11:32:32.884078 : Interaction checking completed
+2026-03-05 11:32:32.918242 : Interactions saved
+2026-03-05 11:32:34.004111 : LLM parsing completed
+2026-03-05 11:32:34.047137 : Medicine validation completed
+2026-03-05 11:32:34.117523 : Prescription saved
+2026-03-05 11:32:34.245880 : Interaction checking completed
+2026-03-05 11:32:34.282743 : Interactions saved
+2026-03-05 11:32:38.427650 : AI summary generated
+2026-03-05 11:32:42.297972 : AI summary generated
+2026-03-05 11:32:45.017329 : AI summary generated
+2026-03-05 11:32:48.913688 : AI summary generated
+2026-03-05 11:57:48.671584 : OCR completed
+2026-03-05 11:57:49.504502 : OCR completed
+2026-03-05 11:57:57.981159 : LLM parsing completed
+2026-03-05 11:57:58.024075 : Medicine validation completed
+2026-03-05 11:57:58.168864 : Prescription saved
+2026-03-05 11:57:58.275081 : Interaction checking completed
+2026-03-05 11:57:58.311296 : Interactions saved
+2026-03-05 11:57:59.381733 : LLM parsing completed
+2026-03-05 11:57:59.417611 : Medicine validation completed
+2026-03-05 11:57:59.473353 : Prescription saved
+2026-03-05 11:57:59.587739 : Interaction checking completed
+2026-03-05 11:57:59.626020 : Interactions saved
+2026-03-05 11:58:03.289310 : AI summary generated
+2026-03-05 11:58:06.977195 : AI summary generated
+2026-03-05 12:08:17.160107 : OCR completed
+2026-03-05 12:08:26.118293 : LLM parsing completed
+2026-03-05 12:08:26.148806 : Medicine validation completed
+2026-03-05 12:08:26.278560 : Prescription saved
+2026-03-05 12:08:26.382603 : Interaction checking completed
+2026-03-05 12:08:26.429205 : Interactions saved
+2026-03-05 12:08:28.094883 : AI summary generated
+2026-03-05 12:09:34.004100 : Symptom analysis completed
+2026-03-05 12:09:34.006227 : Side effect analysis completed
+2026-03-05 12:09:34.006984 : Risk prediction completed
+2026-03-05 12:09:34.058798 : Side effects saved
+2026-03-05 12:09:46.221508 : Symptom AI explanation generated
+2026-03-05 12:23:19.697142 : OCR completed
+2026-03-05 12:23:32.009662 : LLM parsing completed
+2026-03-05 12:23:32.062560 : Medicine validation completed
+2026-03-05 12:23:32.222726 : Prescription saved
+2026-03-05 12:23:32.318999 : Interaction checking completed
+2026-03-05 12:23:32.385361 : Interactions saved
+2026-03-05 12:23:34.620745 : AI summary generated
+2026-03-05 12:59:06.295479 : Symptom analysis completed
+2026-03-05 12:59:06.301336 : Side effect analysis completed
+2026-03-05 12:59:06.302340 : Risk prediction completed
+2026-03-05 12:59:06.387162 : Side effects saved
+2026-03-05 12:59:31.624794 : Symptom AI explanation generated
+2026-03-05 13:00:56.668662 : OCR completed
+2026-03-05 13:01:00.987930 : LLM parsing completed
+2026-03-05 13:01:01.032088 : Medicine validation completed
+2026-03-05 13:01:01.231575 : Prescription saved
+2026-03-05 13:01:01.375932 : Interaction checking completed
+2026-03-05 13:01:01.447233 : Interactions saved
+2026-03-05 13:01:03.792537 : AI summary generated
+2026-03-05 13:02:17.427903 : OCR completed
+2026-03-05 13:02:20.163407 : LLM parsing completed
+2026-03-05 13:02:20.215737 : Medicine validation completed
+2026-03-05 13:02:20.340445 : Prescription saved
+2026-03-05 13:02:20.493828 : Interaction checking completed
+2026-03-05 13:02:20.574911 : Interactions saved
+2026-03-05 13:02:23.137108 : AI summary generated
+2026-03-05 14:33:18.833525 : Symptom analysis completed
+2026-03-05 14:33:18.837219 : Side effect analysis completed
+2026-03-05 14:33:18.838513 : Risk prediction completed
+2026-03-05 14:33:18.893577 : Side effects saved
+2026-03-05 14:33:42.118597 : Symptom AI explanation generated
+2026-03-05 15:50:18.388404 : OCR completed
+2026-03-05 15:50:28.838809 : LLM parsing completed
+2026-03-05 15:50:28.906118 : Medicine validation completed
+2026-03-05 15:50:28.987551 : Prescription saved
+2026-03-05 15:50:29.093012 : Interaction checking completed
+2026-03-05 15:50:29.144132 : Interactions saved
+2026-03-05 15:50:30.707020 : AI summary generated
+2026-03-05 15:51:18.554619 : OCR completed
+2026-03-05 15:51:20.566637 : LLM parsing completed
+2026-03-05 15:51:20.600750 : Medicine validation completed
+2026-03-05 15:51:20.766348 : Prescription saved
+2026-03-05 15:51:20.867194 : Interaction checking completed
+2026-03-05 15:51:21.023113 : Interactions saved
+2026-03-05 15:51:23.664040 : AI summary generated
+2026-03-05 15:52:29.876058 : Symptom analysis completed
+2026-03-05 15:52:29.877235 : Side effect analysis completed
+2026-03-05 15:52:29.878375 : Risk prediction completed
+2026-03-05 15:52:30.046001 : Side effects saved
+2026-03-05 15:52:40.434062 : Symptom AI explanation generated
+2026-03-05 16:00:40.142215 : OCR completed
+2026-03-05 16:00:49.344254 : LLM parsing completed
+2026-03-05 16:00:49.392452 : Medicine validation completed
+2026-03-05 16:00:49.462278 : Prescription saved
+2026-03-05 16:00:49.567281 : Interaction checking completed
+2026-03-05 16:00:49.616620 : Interactions saved
+2026-03-05 16:00:51.498389 : AI summary generated
+2026-03-06 10:55:52.969497 : OCR completed
+2026-03-06 10:56:02.065915 : LLM parsing completed
+2026-03-06 10:56:02.093141 : Medicine validation completed
+2026-03-06 10:56:02.176920 : Prescription saved
+2026-03-06 10:56:02.275325 : Interaction checking completed
+2026-03-06 10:56:02.320796 : Interactions saved
+2026-03-06 10:56:04.100769 : AI summary generated
+2026-03-06 11:08:32.020969 : OCR completed
+2026-03-06 11:08:41.187306 : LLM parsing completed
+2026-03-06 11:08:41.188406 : Medicine validation completed
+2026-03-06 11:08:41.247004 : Prescription saved
+2026-03-06 11:08:41.247616 : Interaction checking completed
+2026-03-06 11:08:41.291061 : Interactions saved
+2026-03-06 11:08:41.291721 : AI summary generated
+2026-03-06 11:09:09.806468 : Symptom analysis completed
+2026-03-06 11:09:09.809508 : Side effect analysis completed
+2026-03-06 11:09:09.811648 : Risk prediction completed
+2026-03-06 11:09:09.870095 : Side effects saved
+2026-03-06 11:09:21.197919 : Symptom AI explanation generated
+2026-03-06 11:12:19.009806 : OCR completed
+2026-03-06 11:12:21.178841 : LLM parsing completed
+2026-03-06 11:12:21.220202 : Medicine validation completed
+2026-03-06 11:12:21.291489 : Prescription saved
+2026-03-06 11:12:21.408419 : Interaction checking completed
+2026-03-06 11:12:21.454850 : Interactions saved
+2026-03-06 11:12:23.330903 : AI summary generated
+2026-03-06 11:13:25.827615 : OCR completed
+2026-03-06 11:13:27.870214 : LLM parsing completed
+2026-03-06 11:13:27.911574 : Medicine validation completed
+2026-03-06 11:13:27.980481 : Prescription saved
+2026-03-06 11:13:28.089737 : Interaction checking completed
+2026-03-06 11:13:28.131920 : Interactions saved
+2026-03-06 11:13:29.920766 : AI summary generated
+2026-03-06 11:33:44.142376 : Symptom analysis completed
+2026-03-06 11:33:44.145034 : Side effect analysis completed
+2026-03-06 11:33:44.146806 : Risk prediction completed
+2026-03-06 11:33:44.220074 : Side effects saved
+2026-03-06 11:34:06.374659 : Symptom AI explanation generated
+2026-03-06 12:03:37.955745 : Symptom analysis completed
+2026-03-06 12:03:37.958502 : Side effect analysis completed
+2026-03-06 12:03:37.959819 : Risk prediction completed
+2026-03-06 12:03:38.015614 : Side effects saved
+2026-03-06 12:04:04.641228 : Symptom AI explanation generated
+2026-03-06 12:04:33.038386 : Symptom analysis completed
+2026-03-06 12:04:33.039496 : Side effect analysis completed
+2026-03-06 12:04:33.040761 : Risk prediction completed
+2026-03-06 12:04:33.098523 : Side effects saved
+2026-03-06 12:04:50.726306 : Symptom AI explanation generated
+2026-03-06 14:56:14.178356 : OCR completed
+2026-03-06 14:56:23.769163 : LLM parsing completed
+2026-03-06 14:56:23.813359 : Medicine validation completed
+2026-03-06 14:56:23.935060 : Prescription saved
+2026-03-06 14:56:24.061055 : Interaction checking completed
+2026-03-06 14:56:24.114379 : Interactions saved
+2026-03-06 14:56:26.781935 : AI summary generated
+2026-03-06 14:56:53.659422 : Symptom analysis completed
+2026-03-06 14:56:53.661617 : Side effect analysis completed
+2026-03-06 14:56:53.663082 : Risk prediction completed
+2026-03-06 14:56:53.713074 : Side effects saved
+2026-03-06 14:57:07.783384 : Symptom AI explanation generated
+2026-03-06 18:44:37.688108 : OCR completed
+2026-03-06 18:44:49.922801 : LLM parsing completed
+2026-03-06 18:44:49.972891 : Medicine validation completed
+2026-03-06 18:44:50.095395 : Prescription saved
+2026-03-06 18:44:50.223486 : Interaction checking completed
+2026-03-06 18:44:50.313556 : Interactions saved
+2026-03-06 18:44:53.440883 : AI summary generated
+2026-03-06 19:48:47.873552 : OCR completed
+2026-03-06 19:48:57.672692 : LLM parsing completed
+2026-03-06 19:48:57.685301 : Medicine validation completed
+2026-03-06 19:48:57.847085 : Prescription saved
+2026-03-06 19:48:57.877705 : Interaction checking completed
+2026-03-06 19:48:58.035644 : Interactions saved
+2026-03-06 19:49:00.312755 : AI summary generated
+2026-03-06 19:54:40.169650 : OCR completed
+2026-03-06 19:54:47.910396 : LLM parsing completed
+2026-03-06 19:54:47.954084 : Medicine validation completed
+2026-03-06 19:54:48.029502 : Prescription saved
+2026-03-06 19:54:48.146414 : Interaction checking completed
+2026-03-06 19:54:48.205442 : Interactions saved
+2026-03-06 19:54:50.846880 : AI summary generated
+2026-03-06 21:40:59.837649 : Symptom analysis completed
+2026-03-06 21:40:59.843155 : Side effect analysis completed
+2026-03-06 21:40:59.843674 : Risk prediction completed
+2026-03-06 21:40:59.888000 : Side effects saved
+2026-03-06 21:41:00.969074 : Symptom analysis completed
+2026-03-06 21:41:00.970203 : Side effect analysis completed
+2026-03-06 21:41:00.971485 : Risk prediction completed
+2026-03-06 21:41:01.022221 : Side effects saved
+2026-03-06 21:41:22.692886 : Symptom AI explanation generated
+2026-03-06 21:41:39.420164 : Symptom AI explanation generated
+2026-03-06 21:50:13.073044 : OCR completed
+2026-03-06 21:50:23.967928 : LLM parsing completed
+2026-03-06 21:50:24.016133 : Medicine validation completed
+2026-03-06 21:50:24.102807 : Prescription saved
+2026-03-06 21:50:24.227051 : Interaction checking completed
+2026-03-06 21:50:24.355891 : Interactions saved
+2026-03-06 21:50:26.920976 : AI summary generated
+2026-03-06 21:51:50.785629 : Symptom analysis completed
+2026-03-06 21:51:50.787641 : Side effect analysis completed
+2026-03-06 21:51:50.789421 : Risk prediction completed
+2026-03-06 21:51:50.844625 : Side effects saved
+2026-03-06 21:52:06.508268 : Symptom AI explanation generated
