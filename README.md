@@ -1,10 +1,10 @@
-🩺 MedSafe AI – Intelligent Medical Safety Assistant
-Project Overview
+## 🩺 MedSafe AI – Intelligent Medical Safety Assistant
+## Project Overview
 
 MedSafe AI is an AI-powered healthcare assistant designed to improve patient safety and medication awareness. The system analyzes medical prescriptions, checks symptoms, and provides insights to help users understand potential health risks and medication issues.
 The platform integrates Artificial Intelligence, Natural Language Processing (NLP), and a secure database system to deliver intelligent medical support through an interactive web interface.
 
-Objectives:
+## Objectives:
 
 1. Detect potential drug interactions and prescription errors
 2. Provide an AI-based symptom checker
@@ -12,7 +12,7 @@ Objectives:
 4. Help users understand medications and health risks
 5. Provide a dashboard to visualize patient interaction history
 
-Technologies Used:
+## Technologies Used:
 
 Python- Backend development
 Streamlit- Web application UI
@@ -22,7 +22,7 @@ Git & GitHub- Version control
 VS Code- Development environment
 
 
-🧠 System Features:
+## 🧠 System Features:
 1. User Authentication
 
 Secure login and registration system
@@ -51,7 +51,7 @@ Maintains logs of previous user interactions
 Helps track health queries over time
 
 
-System Architecture:
+## System Architecture:
 
 User
   │
@@ -69,17 +69,24 @@ Application Logic (Python)
 PostgreSQL Database
 
 
-📊 Future Improvements:
+## 📊 Future Improvements:
 
 1. Machine Learning model training for better diagnosis
 2. Mobile application integration
 3. Voice-based symptom input
 4. Advanced data visualization dashboard
 
+## Project Documentation:
+https://drive.google.com/drive/folders/1zYTo630tU0W8BMiC2z73UQrfMydeNzIw?usp=drive_link
 
-Developed By
+## 🎥 Project Demo Video
+
+Watch the complete demo of MedSafe AI here:
+🔗 https://drive.google.com/drive/folders/1pgFfqRw8R060dvJt_FtMFMWpIvLbG4yU?usp=drive_link
+
+## Developed By
 Ishvari Sabankar
 B.Tech – Computer Science Engineering (IoT & Cybersecurity)
 
-License:
+## License:
 This project is developed for educational and research purposes.
